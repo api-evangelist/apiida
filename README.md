@@ -91,12 +91,13 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [APIIDA Agentic Access](https://apis.io/agentic-access/apiida/apiida-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (4)
 
 The data models the API reads and writes.
 
 - [APIIDA API](https://apis.io/schemas/apiida/apiida-api/)
 - [APIIDA Deployment](https://apis.io/schemas/apiida/apiida-deployment/)
+- [DeploymentRequest](https://apis.io/schemas/apiida/apiida-deployment-request/)
 - [APIIDA Gateway](https://apis.io/schemas/apiida/apiida-gateway/)
 
 #### JSON Structure (3)
