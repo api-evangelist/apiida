@@ -75,11 +75,11 @@ Everything profiled for APIIDA is published on APIs.io rather than in this repos
 ### APIs (6)
 
 - [APIIDA Alarms API](https://apis.io/apis/apiida/apiida-alarms-api/) — Alarm configuration and management
-- [APIIDA Deployments API](https://apis.io/apis/apiida/apiida-deployments-api/) — Gateway deployment operations
 - [APIIDA Gateways API](https://apis.io/apis/apiida/apiida-gateways-api/) — Gateway registration and management operations
 - [APIIDA Monitoring API](https://apis.io/apis/apiida/apiida-monitoring-api/) — Metrics and monitoring operations
 - [APIIDA Versions API](https://apis.io/apis/apiida/apiida-versions-api/) — API version management
 - [APIIDA APIS API](https://apis.io/apis/apiida/apiida-apis-api/) — The Apis API from APIIDA — 1 operation(s) for apis.
+- [APIIDA Deployments API](https://apis.io/apis/apiida/apiida-deployments-api/) — Gateway deployment operations
 
 ### Published properties
 
@@ -89,7 +89,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Apiida Agentic Access](https://apis.io/agentic-access/apiida/apiida-agentic-access/)
+- [APIIDA Agentic Access](https://apis.io/agentic-access/apiida/apiida-agentic-access/)
 
 #### JSON Schema (3)
 
@@ -103,9 +103,9 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Apiida Api Structure](https://apis.io/json-structure/apiida/apiida-api-structure/)
-- [Apiida Deployment Structure](https://apis.io/json-structure/apiida/apiida-deployment-structure/)
-- [Apiida Gateway Structure](https://apis.io/json-structure/apiida/apiida-gateway-structure/)
+- [APIIDA Api Structure](https://apis.io/json-structure/apiida/apiida-api-structure/)
+- [APIIDA Deployment Structure](https://apis.io/json-structure/apiida/apiida-deployment-structure/)
+- [APIIDA Gateway Structure](https://apis.io/json-structure/apiida/apiida-gateway-structure/)
 
 #### JSON-LD (1)
 
@@ -123,9 +123,9 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Apiida Api Example](https://apis.io/examples/apiida/apiida-api-example/)
-- [Apiida Deployment Example](https://apis.io/examples/apiida/apiida-deployment-example/)
-- [Apiida Gateway Example](https://apis.io/examples/apiida/apiida-gateway-example/)
+- [APIIDA Api Example](https://apis.io/examples/apiida/apiida-api-example/)
+- [APIIDA Deployment Example](https://apis.io/examples/apiida/apiida-deployment-example/)
+- [APIIDA Gateway Example](https://apis.io/examples/apiida/apiida-gateway-example/)
 
 #### Collections (8)
 
@@ -140,37 +140,38 @@ Postman and Open Collection request collections.
 - [APIIDA API Control Plane Alarms Monitoring API](https://apis.io/collections/apiida/open-apiida-monitoring-api/)
 - [APIIDA API Control Plane Alarms Versions API](https://apis.io/collections/apiida/open-apiida-versions-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [APIIDA — jsonschema rules](https://apis.io/rules/apiida/apiida-jsonschema-spectral-rules/)
+- [APIIDA API Rules](https://apis.io/rules/apiida/apiida-rules/)
 - [APIIDA API Rules](https://apis.io/rules/apiida/apiida-spectral-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Apiida Authentication](https://apis.io/security/apiida/apiida-authentication/)
-- [Apiida Domain Security](https://apis.io/security/apiida/apiida-domain-security/)
+- [APIIDA Authentication](https://apis.io/security/apiida/apiida-authentication/)
+- [APIIDA Domain Security](https://apis.io/security/apiida/apiida-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Apiida Plans Pricing](https://apis.io/plans/apiida/apiida-plans-pricing/)
+- [APIIDA Plans Pricing](https://apis.io/plans/apiida/apiida-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Apiida Rate Limits](https://apis.io/rate-limits/apiida/apiida-rate-limits/)
+- [APIIDA Rate Limits](https://apis.io/rate-limits/apiida/apiida-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Apiida Finops](https://apis.io/finops/apiida/apiida-finops/)
+- [APIIDA Finops](https://apis.io/finops/apiida/apiida-finops/)
 
 ## Where to find this API
 
@@ -183,7 +184,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 31.4** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 31.4** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -194,7 +195,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 21.4 |
 | Access clarity | 7.9 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 20.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -217,6 +218,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
 
